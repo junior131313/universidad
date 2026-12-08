@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Organiza salidas en grupo y comparte el plan actualizado.">
+  <meta name="theme-color" content="#1b6b3a">
+  <title>Conecta Parques – Planifica con tu grupo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" hidden>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.1c2.9.3 5 2.3 5 5.9"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6c3 2.6 3 10.2 0 12.8M18.4 5.6c-3 2.6-3 10.2 0 12.8"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 2l-7 9h4l-3 5h12l-3-5h4z"/><path d="M12 16v6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7 5.3-5.7"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3L2 20h20z"/><path d="M12 10v4M12 17h.01"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1.1 1.6 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1.1 0-2.1-.6-2.6-1.6M12 6.5V8M12 16v1.5"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12L20 4l-6 16-3-7z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></symbol>
+  </svg>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="app-shell">
+    <header class="app-header">
+      <a href="index.html" class="brand-logo">
+        <svg class="icon" aria-hidden="true"><use href="#i-tree"/></svg>
+        CONECTA PARQUES
+      </a>
+      <button type="button" class="btn-icon btn-perfil" aria-label="Abrir mi perfil y preferencias">
+        <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>
+      </button>
+    </header>
+
+
+    <main id="contenido" class="app-main">
+      <div class="page-header">
+        <h1 class="page-title">Planifica con tu grupo</h1>
+        <p class="page-subtitle">Organiza una salida fácilmente.</p>
+      </div>
+
+      <!-- Tu actividad -->
+      <section class="activity-section" aria-labelledby="heading-actividad">
+        <h2 id="heading-actividad" class="section-title">Tu actividad</h2>
+        <article class="card activity-card">
+          <h3 class="card-title">Salida de fin de semana</h3>
+          <ul class="details-list">
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
+              <span>Sábado · 9:00 a. m.</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+              <span id="txt-total-participantes">5 participantes</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+              <span>Parque seleccionado: <strong id="parque-nombre">Parque Zonal Las Palmeras</strong></span>
+            </li>
+          </ul>
+
+          <!-- Asistente de planificación (IA) -->
+          <div id="asistente-grupo" class="ai-box" aria-live="polite"></div>
+        </article>
+      </section>
+
+      <!-- Requisitos de acceso -->
+      <section class="requirements-section" aria-labelledby="heading-requisitos">
+        <h2 id="heading-requisitos" class="section-title">Requisitos de acceso</h2>
+        <div class="card card-subtle">
+          <ul id="lista-requisitos" class="status-list">
+            <li class="status-item status-ok">
+              <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+              <span>Acceso permitido</span>
+            </li>
+            <li class="status-item status-info">
+              <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+              <span>Sin restricciones para el grupo</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Participantes -->
+      <section class="participants-section" aria-labelledby="heading-participantes">
+        <div class="section-row">
+          <h2 id="heading-participantes" class="section-title">Participantes</h2>
+          <span id="badge-participantes" class="badge badge-pending">Pendiente</span>
+        </div>
+        <p class="progress-text" id="txt-confirmados">3 de 5 confirmados</p>
+        <label for="progreso-confirmacion" class="visually-hidden">Participantes confirmados</label>
+        <progress id="progreso-confirmacion" class="progress-bar" value="3" max="5">3 de 5</progress>
+
+        <details class="participants">
+          <summary>Ver participantes</summary>
+          <ul id="lista-participantes" class="participants-list"></ul>
+        </details>
+      </section>
+
+      <!-- Acciones del grupo -->
+      <section class="actions-section" aria-label="Acciones del grupo">
+        <button type="button" class="btn-secondary" id="btn-invitar" aria-expanded="false" aria-controls="form-invitar">
+          <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>
+          Invitar participantes
+        </button>
+
+        <form id="form-invitar" class="invite-form" novalidate hidden>
+          <label for="input-nombre-invitado" class="form-label">Nombre del participante</label>
+          <input type="text" id="input-nombre-invitado" class="input" autocomplete="off" aria-describedby="error-invitado">
+          <p id="error-invitado" class="field-error" hidden></p>
+          <div class="modal-actions">
+            <button type="button" class="btn-outline" id="btn-cancelar-invitar">Cancelar</button>
+            <button type="submit" class="btn-secondary">Enviar invitación</button>
+          </div>
+        </form>
+
+        <button type="button" class="btn-primary" id="btn-compartir">
+          <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg>
+          Compartir plan actualizado
+        </button>
+        <div id="estado-compartir" class="status-box" role="status" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li>
+          <a href="index.html" class="nav-link">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <span>Buscar</span>
+          </a>
+        </li>
+        <li>
+          <a href="grupo.html" class="nav-link is-active" aria-current="page">
+            <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+            <span>Mi grupo</span>
+          </a>
+        </li>
+        <li>
+          <a href="explorar.html" class="nav-link">
+            <svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg>
+            <span>Explorar</span>
+          </a>
+        </li>
+        <li>
+          <button type="button" class="nav-link btn-perfil">
+            <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>
+            <span>Perfil</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Mensajes para el usuario (los anuncia el lector de pantalla) -->
+  <div id="global-status" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Confirmación antes de acciones importantes -->
+  <dialog id="dlg-confirmar" class="modal" aria-labelledby="dlg-confirmar-titulo">
+    <div class="modal-content">
+      <h2 id="dlg-confirmar-titulo">Confirmar</h2>
+      <dl class="resumen" id="dlg-confirmar-resumen"></dl>
+      <p id="dlg-confirmar-nota" class="hint"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn-outline" id="btn-volver">Volver</button>
+        <button type="button" class="btn-primary" id="btn-confirmar">Confirmar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Perfil y preferencias que usa la IA -->
+  <dialog id="dlg-perfil" class="modal" aria-labelledby="dlg-perfil-titulo">
+    <form class="modal-content" id="form-perfil">
+      <h2 id="dlg-perfil-titulo">Mi perfil y preferencias</h2>
+      <p class="hint">Estas preferencias solo se usan para las sugerencias de IA. Puedes cambiarlas o borrarlas cuando quieras.</p>
+      <fieldset class="pref-group">
+        <legend>Me interesa</legend>
+        <label class="check"><input type="checkbox" name="interes" value="Deportes"> Deportes</label>
+        <label class="check"><input type="checkbox" name="interes" value="Recreación"> Recreación</label>
+        <label class="check"><input type="checkbox" name="interes" value="Naturaleza"> Naturaleza</label>
+      </fieldset>
+      <label class="form-label" for="pref-distancia">Distancia máxima</label>
+      <select id="pref-distancia" class="form-select">
+        <option value="1">Hasta 1 km</option>
+        <option value="3" selected>Hasta 3 km</option>
+        <option value="5">Hasta 5 km</option>
+      </select>
+      <label class="check"><input type="checkbox" id="pref-letra"> Usar letra más grande</label>
+      <div class="modal-actions">
+        <button type="button" class="btn-outline" id="btn-pref-restablecer">Restablecer</button>
+        <button type="submit" class="btn-primary">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

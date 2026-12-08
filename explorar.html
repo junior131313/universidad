@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre actividades nuevas con ayuda del asistente.">
+  <meta name="theme-color" content="#1b6b3a">
+  <title>Conecta Parques – Descubre nuevas actividades</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" hidden>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.1c2.9.3 5 2.3 5 5.9"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6c3 2.6 3 10.2 0 12.8M18.4 5.6c-3 2.6-3 10.2 0 12.8"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 2l-7 9h4l-3 5h12l-3-5h4z"/><path d="M12 16v6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7 5.3-5.7"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3L2 20h20z"/><path d="M12 10v4M12 17h.01"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1.1 1.6 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1.1 0-2.1-.6-2.6-1.6M12 6.5V8M12 16v1.5"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h6a3 3 0 0 0 0-6h-4a3 3 0 0 1 0-6h6"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12L20 4l-6 16-3-7z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></symbol>
+  </svg>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="app-shell">
+    <header class="app-header">
+      <a href="index.html" class="brand-logo">
+        <svg class="icon" aria-hidden="true"><use href="#i-tree"/></svg>
+        CONECTA PARQUES
+      </a>
+      <button type="button" class="btn-icon btn-perfil" aria-label="Abrir mi perfil y preferencias">
+        <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>
+      </button>
+    </header>
+
+
+    <main id="contenido" class="app-main">
+      <div class="page-header">
+        <h1 class="page-title">Descubre nuevas actividades</h1>
+        <p class="page-subtitle">Encuentra una actividad que disfrutes.</p>
+      </div>
+
+      <!-- Asistente inteligente (texto y voz) -->
+      <section class="assistant-section" aria-labelledby="heading-asistente">
+        <div class="card assistant-card">
+          <div class="section-row">
+            <h2 id="heading-asistente" class="section-title">
+              <svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg>
+              Asistente inteligente
+            </h2>
+            <span class="badge badge-ia">IA</span>
+          </div>
+          <p class="assistant-prompt" id="pregunta-asistente">¿Qué te gustaría hacer hoy?</p>
+          <form class="assistant-form">
+            <label for="input-asistente" class="visually-hidden">Escribe o habla con el asistente</label>
+            <input type="text" id="input-asistente" name="consulta" class="input"
+              placeholder="Escribe o habla con el asistente..." autocomplete="off" aria-describedby="pregunta-asistente">
+            <p id="estado-voz" class="listening" hidden><span class="pulse" aria-hidden="true"></span>Escuchando… (simulación de voz)</p>
+            <div class="voice-row">
+              <button type="submit" class="btn-send">
+                <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+                Enviar
+              </button>
+              <button type="button" class="btn-voice" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg>
+                <span class="btn-voice-text">Hablar</span>
+              </button>
+            </div>
+          </form>
+          <div class="chips" role="group" aria-label="Ejemplos para preguntar">
+            <button type="button" class="chip" data-consulta="Algo tranquilo al aire libre">Algo tranquilo al aire libre</button>
+            <button type="button" class="chip" data-consulta="Hacer deporte">Hacer deporte</button>
+            <button type="button" class="chip" data-consulta="Algo gratis para ir con mi familia">Algo gratis para ir con mi familia</button>
+          </div>
+          <div id="voz-confirmacion" class="ai-box" hidden></div>
+          <div id="respuesta-ia" class="ai-box" aria-live="polite" hidden></div>
+        </div>
+
+        <!-- Búsqueda manual (alternativa a la IA) -->
+        <div id="busqueda-manual" class="card card-subtle" hidden>
+          <h3 class="card-title" id="titulo-manual">Busca tú mismo por categoría</h3>
+          <div class="chips" role="group" aria-labelledby="titulo-manual">
+            <button type="button" class="chip" data-categoria="Deportes" aria-pressed="false">Deportes</button>
+            <button type="button" class="chip" data-categoria="Recreación" aria-pressed="false">Recreación</button>
+            <button type="button" class="chip" data-categoria="Naturaleza" aria-pressed="false">Naturaleza</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Actividades recomendadas -->
+      <section class="recommended-section" aria-labelledby="heading-recomendadas">
+        <div class="section-row">
+          <h2 id="heading-recomendadas" class="section-title">Actividades recomendadas</h2>
+          <span class="badge badge-ia" id="origen-recomendacion">
+            <svg class="icon" aria-hidden="true"><use href="#i-sparkle"/></svg>
+            Sugerido por IA
+          </span>
+        </div>
+        <article class="card activity-card">
+          <div class="activity-head">
+            <span class="activity-icon" aria-hidden="true">
+              <svg class="icon"><use href="#i-tree"/></svg>
+            </span>
+            <div>
+              <h3 class="card-title" id="actividad-titulo">Parque recreativo</h3>
+              <p class="card-meta" id="actividad-meta">A 15 min · Acceso gratuito</p>
+            </div>
+          </div>
+          <button type="button" class="btn-outline" id="btn-detalles" aria-expanded="false" aria-controls="detalles-actividad">Ver detalles</button>
+          <dl id="detalles-actividad" class="activity-details info-list" hidden>
+            <div class="info-item"><dt>Horario:</dt><dd id="det-horario">6:00 a. m. a 8:00 p. m.</dd></div>
+            <div class="info-item"><dt>Condiciones:</dt><dd id="det-condiciones">Juegos, bancas con sombra, baños y acceso para silla de ruedas</dd></div>
+            <div class="info-item"><dt>Cómo llegar:</dt><dd id="det-llegar">Buses 12 o 15, paradero Av. Principal</dd></div>
+          </dl>
+        </article>
+      </section>
+
+      <!-- Antes de visitar -->
+      <section class="info-section" aria-labelledby="heading-antes-visitar">
+        <h2 id="heading-antes-visitar" class="section-title">Antes de visitar</h2>
+        <dl class="card card-subtle info-list">
+          <div class="info-item">
+            <svg class="icon" aria-hidden="true"><use href="#i-route"/></svg>
+            <dt>Distancia:</dt>
+            <dd id="info-distancia">2 km</dd>
+          </div>
+          <div class="info-item">
+            <svg class="icon" aria-hidden="true"><use href="#i-coin"/></svg>
+            <dt>Costo:</dt>
+            <dd id="info-costo">Gratuito</dd>
+          </div>
+          <div class="info-item">
+            <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+            <dt>Tiempo de traslado:</dt>
+            <dd id="info-traslado">15 min</dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- Ayuda -->
+      <section class="help-section" aria-label="Ayuda">
+        <button type="button" class="btn-help">
+          <svg class="icon" aria-hidden="true"><use href="#i-help"/></svg>
+          Necesito ayuda
+        </button>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegación principal">
+      <ul class="nav-list">
+        <li>
+          <a href="index.html" class="nav-link">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <span>Buscar</span>
+          </a>
+        </li>
+        <li>
+          <a href="grupo.html" class="nav-link">
+            <svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>
+            <span>Mi grupo</span>
+          </a>
+        </li>
+        <li>
+          <a href="explorar.html" class="nav-link is-active" aria-current="page">
+            <svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg>
+            <span>Explorar</span>
+          </a>
+        </li>
+        <li>
+          <button type="button" class="nav-link btn-perfil">
+            <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>
+            <span>Perfil</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Guía paso a paso -->
+  <dialog id="dlg-ayuda" class="modal" aria-labelledby="dlg-ayuda-titulo">
+    <div class="modal-content">
+      <h2 id="dlg-ayuda-titulo">¿Cómo encontrar una actividad?</h2>
+      <ol class="steps" id="pasos-ayuda">
+        <li>Escribe lo que te gustaría hacer o toca «Hablar».</li>
+        <li>Revisa la sugerencia. Si no te gusta, toca «Otra opción» o «Prefiero buscar yo».</li>
+        <li>Mira la distancia, el costo y el tiempo de traslado antes de ir.</li>
+      </ol>
+      <button type="button" class="btn-outline" id="btn-leer-guia">Escuchar la guía</button>
+      <label class="check"><input type="checkbox" id="ayuda-letra"> Usar letra más grande</label>
+      <button type="button" class="btn-secondary" id="btn-cerrar-guia">Entendido</button>
+    </div>
+  </dialog>
+
+  <!-- Mensajes para el usuario (los anuncia el lector de pantalla) -->
+  <div id="global-status" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Confirmación antes de acciones importantes -->
+  <dialog id="dlg-confirmar" class="modal" aria-labelledby="dlg-confirmar-titulo">
+    <div class="modal-content">
+      <h2 id="dlg-confirmar-titulo">Confirmar</h2>
+      <dl class="resumen" id="dlg-confirmar-resumen"></dl>
+      <p id="dlg-confirmar-nota" class="hint"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn-outline" id="btn-volver">Volver</button>
+        <button type="button" class="btn-primary" id="btn-confirmar">Confirmar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Perfil y preferencias que usa la IA -->
+  <dialog id="dlg-perfil" class="modal" aria-labelledby="dlg-perfil-titulo">
+    <form class="modal-content" id="form-perfil">
+      <h2 id="dlg-perfil-titulo">Mi perfil y preferencias</h2>
+      <p class="hint">Estas preferencias solo se usan para las sugerencias de IA. Puedes cambiarlas o borrarlas cuando quieras.</p>
+      <fieldset class="pref-group">
+        <legend>Me interesa</legend>
+        <label class="check"><input type="checkbox" name="interes" value="Deportes"> Deportes</label>
+        <label class="check"><input type="checkbox" name="interes" value="Recreación"> Recreación</label>
+        <label class="check"><input type="checkbox" name="interes" value="Naturaleza"> Naturaleza</label>
+      </fieldset>
+      <label class="form-label" for="pref-distancia">Distancia máxima</label>
+      <select id="pref-distancia" class="form-select">
+        <option value="1">Hasta 1 km</option>
+        <option value="3" selected>Hasta 3 km</option>
+        <option value="5">Hasta 5 km</option>
+      </select>
+      <label class="check"><input type="checkbox" id="pref-letra"> Usar letra más grande</label>
+      <div class="modal-actions">
+        <button type="button" class="btn-outline" id="btn-pref-restablecer">Restablecer</button>
+        <button type="submit" class="btn-primary">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
