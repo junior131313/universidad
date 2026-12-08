@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b46">
+  <meta name="description" content="Conecta Parques: encuentra espacios, organiza salidas y descubre actividades en parques de tu ciudad.">
+  <title>Conecta Parques | Una nueva experiencia digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Conecta Parques, inicio">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M20 4c-7.8 8.8-12 14.3-12 21a12 12 0 0 0 24 0C32 18.3 27.8 12.8 20 4Z"/><path d="M20 14c-3.8 4.7-5.8 7.7-5.8 11.1a5.8 5.8 0 0 0 11.6 0C25.8 21.7 23.8 18.7 20 14Z"/></svg></span>
+      <span><strong>conecta</strong><small>PARQUES</small></span>
+    </a>
+    <div class="topbar-right">
+      <span class="service-status"><span class="status-dot"></span> Servicio municipal</span>
+      <button class="avatar-button" type="button" aria-label="Abrir perfil" id="profileButton">LM</button>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="intro" id="inicio">
+      <div>
+        <p class="eyebrow">TU CIUDAD, MÁS CERCA DE LA NATURALEZA</p>
+        <h1>Hay un parque para<br><em>cada momento.</em></h1>
+        <p class="intro-copy">Encuentra espacios, organiza una salida o descubre algo nuevo al aire libre.</p>
+      </div>
+      <div class="intro-art" aria-hidden="true">
+        <div class="sun"></div><div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="tree tree-one"><i></i></div><div class="tree tree-two"><i></i></div>
+        <div class="art-path"></div>
+      </div>
+    </section>
+
+    <section class="workspace" aria-label="Interfaces por segmento">
+      <aside class="segment-rail">
+        <p class="rail-label">EXPERIENCIA</p>
+        <button class="segment-tab active" data-screen="quick" type="button" aria-current="page">
+          <span class="tab-icon">◷</span><span><strong>Voy con poco tiempo</strong><small>Buscar y reservar</small></span>
+        </button>
+        <button class="segment-tab" data-screen="group" type="button">
+          <span class="tab-icon">♧</span><span><strong>Voy en grupo</strong><small>Planificar una salida</small></span>
+        </button>
+        <button class="segment-tab" data-screen="explore" type="button">
+          <span class="tab-icon">✳</span><span><strong>Quiero explorar</strong><small>Descubrir y recibir ayuda</small></span>
+        </button>
+        <div class="rail-note"><span class="note-icon">✦</span><p><strong>Un espacio para todos</strong><br>Información clara, decisiones sencillas y control en tus manos.</p></div>
+      </aside>
+
+      <div class="screen-area">
+        <section class="screen-panel active" id="screen-quick" data-panel="quick" aria-labelledby="quick-title">
+          <div class="panel-heading">
+            <div><p class="eyebrow">SEGMENTO 01 · BÚSQUEDA RÁPIDA</p><h2 id="quick-title">Encuentra tu espacio</h2><p>Tu próxima pausa está más cerca de lo que crees.</p></div>
+            <span class="panel-index">01 / 03</span>
+          </div>
+          <div class="quick-search-card">
+            <div class="search-field"><span class="field-icon">⌖</span><label class="sr-only" for="locationInput">Ubicación</label><input id="locationInput" value="Cerca de mi ubicación" aria-label="Ubicación"><button type="button" class="text-action" id="useLocation">Usar mi ubicación</button></div>
+            <div class="search-controls">
+              <div class="control-block"><label for="visitDate">¿Cuándo quieres ir?</label><input id="visitDate" type="date"></div>
+              <div class="control-block"><label for="visitTime">Horario</label><select id="visitTime"><option value="any">Cualquier hora</option><option value="morning">Mañana</option><option value="afternoon">Tarde</option><option value="evening">Noche</option></select></div>
+              <div class="control-block"><label for="spaceType">Tipo de espacio</label><select id="spaceType"><option value="all">Todos</option><option value="court">Canchas</option><option value="park">Parques</option><option value="bike">Ciclovías</option></select></div>
+            </div>
+            <button class="primary-button" id="searchSpaces" type="button"><span>⌕</span> Buscar espacios disponibles</button>
+          </div>
+          <div class="results-heading"><div><h3>Espacios disponibles</h3><p id="resultCount">Opciones cerca de ti</p></div><button class="filter-button" id="clearFilters" type="button">↺ Limpiar filtros</button></div>
+          <div class="space-grid" id="spaceResults">
+            <article class="space-card" data-kind="court" data-time="evening" data-name="Cancha deportiva Los Álamos">
+              <div class="space-visual court-visual"><span class="photo-tag">DEPORTE</span><span class="visual-ball">●</span></div>
+              <div class="space-content"><div class="space-title-row"><h4>Cancha deportiva Los Álamos</h4><span class="available-dot" title="Disponible"></span></div><p class="space-meta">⌖ A 10 min · San Miguel</p><div class="space-bottom"><span><strong>S/ 12</strong> <small>/ hora</small></span><span class="availability">Disponible hoy</span></div><button class="outline-button reserve-button" data-place="Cancha deportiva Los Álamos" type="button">Ver horarios</button></div>
+            </article>
+            <article class="space-card" data-kind="park" data-time="morning afternoon" data-name="Parque de la Arboleda">
+              <div class="space-visual park-visual"><span class="photo-tag">ÁREAS VERDES</span><span class="visual-sun">✳</span></div>
+              <div class="space-content"><div class="space-title-row"><h4>Parque de la Arboleda</h4><span class="available-dot" title="Disponible"></span></div><p class="space-meta">⌖ A 14 min · Pueblo Libre</p><div class="space-bottom"><span><strong>Gratis</strong></span><span class="availability">Acceso libre</span></div><button class="outline-button reserve-button" data-place="Parque de la Arboleda" type="button">Ver detalles</button></div>
+            </article>
+            <article class="space-card" data-kind="bike" data-time="morning afternoon" data-name="Ruta verde del río">
+              <div class="space-visual bike-visual"><span class="photo-tag">CICLOVÍA</span><span class="visual-bike">↗</span></div>
+              <div class="space-content"><div class="space-title-row"><h4>Ruta verde del río</h4><span class="available-dot" title="Disponible"></span></div><p class="space-meta">⌖ A 18 min · Magdalena</p><div class="space-bottom"><span><strong>Gratis</strong></span><span class="availability">Abierta</span></div><button class="outline-button reserve-button" data-place="Ruta verde del río" type="button">Ver detalles</button></div>
+            </article>
+          </div>
+          <div class="inline-feedback" id="quickFeedback" role="status" aria-live="polite"></div>
+          <div class="principle-strip"><span>✓ Disponibilidad visible</span><span>✓ Filtros simples</span><span>✓ Confirmación inmediata</span></div>
+        </section>
+
+        <section class="screen-panel" id="screen-group" data-panel="group" aria-labelledby="group-title" hidden>
+          <div class="panel-heading">
+            <div><p class="eyebrow">SEGMENTO 02 · PLANIFICACIÓN GRUPAL</p><h2 id="group-title">Planifica con tu grupo</h2><p>Coordinen una salida sin sorpresas en el camino.</p></div>
+            <span class="panel-index">02 / 03</span>
+          </div>
+          <div class="group-layout">
+            <div class="group-main">
+              <div class="trip-card">
+                <div class="trip-top"><span class="mini-label">TU ACTIVIDAD</span><span class="draft-state"><i></i> Borrador editable</span></div>
+                <label class="form-label" for="planName">Nombre del plan</label><input class="large-input" id="planName" value="Salida de fin de semana">
+                <div class="form-two"><div><label class="form-label" for="planDate">Fecha</label><input id="planDate" type="date"></div><div><label class="form-label" for="planTime">Hora</label><input id="planTime" type="time" value="09:00"></div></div>
+                <label class="form-label" for="planPlace">Espacio elegido</label><select class="full-input" id="planPlace"><option>Parque de la Arboleda</option><option>Cancha deportiva Los Álamos</option><option>Ruta verde del río</option></select>
+                <div class="access-check"><div class="check-icon">✓</div><div><strong>Revisa las condiciones de acceso</strong><p>Acceso general permitido. No se identifican restricciones para este grupo.</p></div><span class="verified-label">Verificado</span></div>
+              </div>
+              <div class="participant-card">
+                <div class="card-title-row"><div><h3>Participantes</h3><p>Invita a quienes quieras sumar al plan.</p></div><span class="participant-count" id="participantCount">3 / 5</span></div>
+                <div class="progress-track"><span id="participantProgress" style="width:60%"></span></div>
+                <div class="participants" id="participantsList"><div class="participant"><span class="person-avatar mint">LM</span><span><strong>Lucía M.</strong><small>Organizadora</small></span><span class="confirm-status">Confirmado</span></div><div class="participant"><span class="person-avatar peach">AR</span><span><strong>Andrés R.</strong><small>Invitado</small></span><span class="confirm-status">Confirmado</span></div><div class="participant"><span class="person-avatar lilac">CV</span><span><strong>Camila V.</strong><small>Invitada</small></span><span class="pending-status">Pendiente</span></div></div>
+                <button class="secondary-button" id="addParticipant" type="button">＋ Añadir participante</button>
+                <div class="share-row"><button class="primary-button" id="sharePlan" type="button">↗ Compartir plan actualizado</button><button class="icon-button" id="copyPlan" type="button" aria-label="Copiar resumen del plan">▢</button></div>
+                <p class="helper-text" id="groupFeedback" role="status" aria-live="polite">Puedes editar el plan antes de compartirlo.</p>
+              </div>
+            </div>
+            <aside class="group-aside"><div class="aside-illustration"><div class="circle-sun"></div><span>♧</span></div><h3>Todos en la misma página</h3><p>Comparte un enlace con la fecha, el lugar y las condiciones de acceso siempre actualizadas.</p><ul class="check-list"><li>Invitaciones en un solo lugar</li><li>Confirmaciones visibles</li><li>Restricciones antes de salir</li></ul></aside>
+          </div>
+          <div class="principle-strip"><span>✓ Estado de participantes</span><span>✓ Restricciones anticipadas</span><span>✓ Información compartible</span></div>
+        </section>
+
+        <section class="screen-panel" id="screen-explore" data-panel="explore" aria-labelledby="explore-title" hidden>
+          <div class="panel-heading">
+            <div><p class="eyebrow">SEGMENTO 03 · DESCUBRIMIENTO ASISTIDO</p><h2 id="explore-title">Descubre algo nuevo</h2><p>Cuéntanos qué te gustaría hacer. Te ayudamos paso a paso.</p></div>
+            <span class="panel-index">03 / 03</span>
+          </div>
+          <div class="explore-layout">
+            <div class="explore-main">
+              <section class="assistant-card" aria-label="Asistente inteligente">
+                <div class="assistant-head"><div class="assistant-avatar">✳</div><div><strong>Guía de Conecta</strong><small><i></i> Asistente de actividades</small></div><span class="ai-label">IA DE APOYO</span></div>
+                <div class="assistant-message"><p>¡Hola! Puedo ayudarte a encontrar una actividad según tus gustos, tiempo y presupuesto. ¿Qué te gustaría hacer?</p></div>
+                <div class="suggestion-chips"><button type="button" data-prompt="Quiero una actividad tranquila y gratuita">Algo tranquilo</button><button type="button" data-prompt="Busco una actividad física para principiantes">Hacer ejercicio</button><button type="button" data-prompt="Quiero una actividad para compartir con mi familia">En familia</button></div>
+                <form class="assistant-input-row" id="assistantForm"><label class="sr-only" for="assistantInput">Escribe tu consulta</label><input id="assistantInput" placeholder="Escribe lo que tienes en mente..." autocomplete="off"><button class="mic-button" id="voiceButton" type="button" aria-label="Usar voz" title="Usar voz">♩</button><button class="send-button" type="submit" aria-label="Enviar consulta">↑</button></form>
+                <p class="voice-note" id="voiceNote">También puedes escribir o usar el micrófono si tu navegador lo permite.</p>
+              </section>
+              <section class="recommendations"><div class="results-heading"><div><h3>Actividades recomendadas</h3><p>Opciones sencillas para empezar.</p></div><span class="recommendation-tag">Para explorar</span></div>
+                <article class="recommend-card"><div class="recommend-icon green-icon">♧</div><div class="recommend-content"><div class="recommend-title"><h4>Caminata entre árboles</h4><span class="match-tag">Buena opción</span></div><p>Parque de la Arboleda · Actividad tranquila</p><div class="recommend-facts"><span>⌖ 2 km</span><span>◷ 15 min</span><span>Gratis</span></div><button type="button" class="link-button detail-button" data-activity="Caminata entre árboles">Ver detalles <span>→</span></button></div></article>
+                <article class="recommend-card"><div class="recommend-icon orange-icon">⚽</div><div class="recommend-content"><div class="recommend-title"><h4>Deporte recreativo</h4><span class="match-tag">Principiantes</span></div><p>Cancha Los Álamos · Actividad física</p><div class="recommend-facts"><span>⌖ 3 km</span><span>◷ 20 min</span><span>Desde S/ 12</span></div><button type="button" class="link-button detail-button" data-activity="Deporte recreativo">Ver detalles <span>→</span></button></div></article>
+              </section>
+            </div>
+            <aside class="explore-aside"><div class="before-visit"><span class="eyebrow">ANTES DE VISITAR</span><h3>Compara con tranquilidad</h3><p>La información importante, en un solo lugar.</p><div class="visit-detail"><span class="visit-icon">⌖</span><span><small>Distancia</small><strong id="detailDistance">2 km</strong></span></div><div class="visit-detail"><span class="visit-icon">◷</span><span><small>Tiempo estimado</small><strong id="detailTime">15 min</strong></span></div><div class="visit-detail"><span class="visit-icon">S/</span><span><small>Costo de acceso</small><strong id="detailCost">Gratuito</strong></span></div><div class="visit-detail"><span class="visit-icon">✓</span><span><small>Acceso</small><strong>Condiciones visibles</strong></span></div><button class="secondary-button help-button" id="guidedHelp" type="button">¿Necesitas ayuda? <span>→</span></button></div><div class="control-note"><span>⌁</span><p><strong>Tú decides.</strong> Las recomendaciones son orientativas. Puedes modificarlas o explorar por tu cuenta.</p></div></aside>
+          </div>
+          <div class="principle-strip"><span>✓ Lenguaje sencillo</span><span>✓ Voz o texto</span><span>✓ Decisión bajo control del usuario</span></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="footer-note"><span class="footer-leaf">♧</span><p><strong>Conecta Parques</strong> · Espacios públicos para disfrutar, compartir y descubrir.</p><span class="footer-city">Una iniciativa de tu municipalidad</span></section>
+  </main>
+
+  <dialog class="app-dialog" id="appDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-top"><span class="dialog-symbol" id="dialogSymbol">✳</span><button class="dialog-close" id="closeDialog" type="button" aria-label="Cerrar">×</button></div>
+    <h2 id="dialogTitle">Detalles</h2><div id="dialogBody"></div><div class="dialog-actions" id="dialogActions"><button class="secondary-button" id="cancelDialog" type="button">Cerrar</button><button class="primary-button" id="confirmDialog" type="button">Continuar</button></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
